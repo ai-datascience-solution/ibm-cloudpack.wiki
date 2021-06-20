@@ -13,6 +13,8 @@
 - [ ] Creating Custom sercurity context constraints for services
 - [ ] Changing required node settings
 
+***
+
 
 ## Cluster Sizing and Requires
 Depending on the Service bundle, Number of compute node, CPU, Memory and Persistent storages need to be sized.
@@ -35,3 +37,23 @@ oc get secret/pull-secret -n openshift-config \
 oc set data secret/pull-secret -n openshift-config --from-file=.dockerconfigjson=/tmp/dockerconfig.json
 ```
 
+### Image Content Source Policy
+```
+cat <<EOF |oc apply -f -
+apiVersion: operator.openshift.io/v1alpha1
+kind: ImageContentSourcePolicy
+metadata:
+  name: cloud-pak-for-data-mirror
+spec:
+  repositoryDigestMirrors:
+  - mirrors:
+    - ${PRIVATE_REGISTRY}
+    source: quay.io/opencloudio
+  - mirrors:
+    - ${PRIVATE_REGISTRY}
+    source: cp.icr.io/cp
+  - mirrors:
+    - ${PRIVATE_REGISTRY}
+    source: icr.io/cpopen
+EOF
+```
