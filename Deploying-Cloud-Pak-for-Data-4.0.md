@@ -5,7 +5,7 @@
 - [ ] Cluster Size Requirements
 - [ ] Setting up Persistent Storage
 - [ ] Creating Project namespaces
-- [ ] Obtainting prerequisites
+- [ ] Obtaining prerequisites
 - [ ] Mirror images to you container registry
 - [ ] Configuring your cluster to pull Cloud Pak for Data images
 - [ ] Installing Cloud Pak foundational services
