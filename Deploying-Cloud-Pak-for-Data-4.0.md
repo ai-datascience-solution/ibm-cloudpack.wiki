@@ -15,4 +15,4 @@
 
 
 ## Cluster Sizing and Requires
-Depends of the Service, CPU
+Depending on the Service bundle, Number of compute node, CPU, Memory and Persistent storages need to be sized.
