@@ -1,8 +1,6 @@
 
 ### Airgap Deployment of Watson Knowledge Catalog
 
-![Deployment architecture model](https://github.ibm.com/ekambara/cpd-images/blob/master/danske.png)
-
 
 ## Topics
 
